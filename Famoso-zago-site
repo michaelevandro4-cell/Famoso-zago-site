@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Famoso Zago</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Poppins', sans-serif;
+      background-color: #111;
+      color: #fff;
+    }
+    header {
+      background-color: #000;
+      padding: 30px;
+      text-align: center;
+    }
+    header h1 {
+      font-size: 2.5em;
+      color: #ffd700;
+    }
+    nav a {
+      margin: 0 15px;
+      color: #ffd700;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    section {
+      padding: 40px;
+      max-width: 900px;
+      margin: auto;
+    }
+    h2 {
+      color: #ffd700;
+    }
+    footer {
+      background-color: #000;
+      text-align: center;
+      padding: 20px;
+      font-size: 14px;
+      color: #aaa;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Famoso Zago</h1>
+    <nav>
+      <a href="#biografia">Biografia</a>
+      <a href="#conteudos">Conteúdos</a>
+      <a href="#galeria">Galeria</a>
+      <a href="#contato">Contato</a>
+    </nav>
+  </header>
+
+  <section id="biografia">
+    <h2>📖 Biografia</h2>
+    <p>Zago é uma personalidade marcante, conhecida por sua autenticidade, carisma e impacto nas redes sociais. Sua jornada inspira milhares de seguidores todos os dias.</p>
+  </section>
+
+  <section id="conteudos">
+    <h2>🎥 Conteúdos</h2>
+    <p>Confira os vídeos mais populares, projetos especiais e postagens virais que tornaram Zago uma referência no mundo digital.</p>
+  </section>
+
+  <section id="galeria">
+    <h2>📸 Galeria</h2>
+    <p>Explore momentos icônicos, bastidores e homenagens feitas por fãs. Em breve: fanarts e fotos exclusivas!</p>
+  </section>
+
+  <section id="contato">
+    <h2>📧 Contato</h2>
+    <p>Quer enviar uma mensagem para Zago? Escreva para <strong>contato@famosozago.com</strong> ou siga nas redes sociais.</p>
+  </section>
+
+  <footer>
+    &copy; 2025 Famoso Zago. Todos os direitos reservados.
+  </footer>
+
+</body>
+</html>
